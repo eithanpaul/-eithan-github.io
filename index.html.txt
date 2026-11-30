@@ -8,7 +8,7 @@
 </head>
 <body>
   <main class="card">
-    <img src="avatar.jpg" alt="Photo or avatar of Your Full Name" class="avatar" />
+    <img src="avatar.jpg" alt="avatar.jpg" class="avatar" />
     <h1>Eithan Paul Encilay</h1>
     <p class="course">BS Information Technology — BSIT 261-2C</p>
     <p class="bio">
@@ -17,7 +17,7 @@
     </p>
     <a
       class="repo-link"
-      href="https://github.com/your-github-eithan/github-desktop-practice"
+      href="https://github.com/your-github-eithanpaul/github-desktop-practice"
       target="_blank"
       rel="noopener noreferrer"
     >
