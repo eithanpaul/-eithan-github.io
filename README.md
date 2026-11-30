@@ -1,5 +1,7 @@
 # Personal Website
 
+![My Photo or Preview](avatar.jpg)
+
 Source repository for my personal website hosted on GitHub Pages.
 
 - **Student:** Your Full Name
