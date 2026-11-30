@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eithan Paul Encilay — Personal Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <img src="avatar.jpg" alt="Photo or avatar of Your Full Name" class="avatar" />
+    <h1>Eithan Paul Encilay</h1>
+    <p class="course">BS Information Technology — BSIT 261-2C</p>
+    <p class="bio">
+      Hi! I am a student learning version control with GitHub Desktop and publishing
+      static websites using GitHub Pages.
+    </p>
+    <a
+      class="repo-link"
+      href="https://github.com/your-github-eithan/github-desktop-practice"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View My Part 1 Repository (github-desktop-practice)
+    </a>
+  </main>
+</body>
+</html>
