@@ -1,58 +1,27 @@
-<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eithan Paul Encilay — Personal Page</title>
+  <title>Eithan — Personal Page</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="card">
-    <img src="avatar.jpg" alt="avatar.jpg" class="avatar" />
-    <h1>Eithan Paul Encilay</h1>
+    <img src="avatar.jpg" alt="Photo of Eithan" class="avatar" />
+    <h1>Estigfend</h1>
     <p class="course">BS Information Technology — BSIT 261-2C</p>
     <p class="bio">
-      Hi! I am a student learning version control with GitHub Desktop and publishing
-      static websites using GitHub Pages.
+      Write a short bio about yourself, what you are learning, or your interests.
     </p>
     <a
       class="repo-link"
-      href="https://github.com/your-github-eithanpaul/github-desktop-practice"
+      href="https://github.com/eithanpaul/github-desktop-practice"
       target="_blank"
       rel="noopener noreferrer"
     >
-      View My Part 1 Repository (github-desktop-practice)
+      Part 1 Repository: github-desktop-practice
     </a>
   </main>
 </body>
-=======
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eithan Paul Encilay — Personal Page</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <main class="card">
-    <img src="avatar.jpg" alt="Photo or avatar of Your Full Name" class="avatar" />
-    <h1>Eithan Paul Encilay</h1>
-    <p class="course">BS Information Technology — BSIT 261-2C</p>
-    <p class="bio">
-      Hi! I am a student learning version control with GitHub Desktop and publishing
-      static websites using GitHub Pages.
-    </p>
-    <a
-      class="repo-link"
-      href="https://github.com/your-github-eithan/github-desktop-practice"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      View My Part 1 Repository (github-desktop-practice)
-    </a>
-  </main>
-</body>
->>>>>>> 0e6fb76698099614ce6c5f70a03fdb389bf66ae0
 </html>
